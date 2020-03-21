@@ -1,11 +1,11 @@
 {
   "scripts": {
-    "start": "node server.js"
+    "start": "node init && node server.js"
   },
   "author": "justadudewhohacks",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.16.4",
-    "request": "^2.88.0"
+    "express": "^4.17.1",
+    "request": "^2.88.2"
   }
 }
